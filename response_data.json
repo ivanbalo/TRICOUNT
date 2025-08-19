@@ -2,30 +2,30 @@
   "Response": [
     {
       "Registry": {
-        "id": 67756078,
-        "created": "2024-12-22 21:38:05.896517",
-        "updated": "2024-12-22 21:38:05.960050",
-        "uuid": "98444ce4-48ec-4278-8eeb-240ad2960d1d",
-        "currency": "USD",
-        "emoji": null,
-        "title": "City trip",
+        "id": 87237131,
+        "created": "2025-08-18 18:02:10.557067",
+        "updated": "2025-08-19 07:41:55.579088",
+        "uuid": "ce25a402-86e8-4129-8f8c-d54c467f41f1",
+        "currency": "EUR",
+        "emoji": "\ud83c\udded\ud83c\uddf7",
+        "title": "CROACIA-ME",
         "description": null,
-        "category": "OTHER",
+        "category": "GENERAL",
         "status": "READ_WRITE",
         "membership_uuid_active": null,
         "memberships": [
           {
             "RegistryMembershipNonUser": {
-              "id": 282769154,
-              "created": "2024-12-22 21:38:05.908984",
-              "updated": "2024-12-22 21:38:05.986859",
-              "uuid": "68c504e3-3ebc-4be3-be6d-ee8f2b794aca",
+              "id": 364419389,
+              "created": "2025-08-18 18:02:10.571293",
+              "updated": "2025-08-18 18:05:25.811031",
+              "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
               "alias": {
-                "display_name": "Alex",
+                "display_name": "Ivan R.",
                 "pointer": {
                   "type": "UUID",
-                  "value": "d11e9afa-cd1c-4622-8358-f99e122fd6ac",
-                  "name": "Alex"
+                  "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "name": "Ivan R."
                 }
               },
               "status": "ACTIVE",
@@ -41,66 +41,16 @@
           },
           {
             "RegistryMembershipNonUser": {
-              "id": 282769155,
-              "created": "2024-12-22 21:38:05.923173",
-              "updated": "2024-12-22 21:38:05.994001",
-              "uuid": "99c85552-c3d3-47d7-a95d-b802ff1136b4",
+              "id": 364419391,
+              "created": "2025-08-18 18:02:10.591952",
+              "updated": "2025-08-18 18:05:25.825619",
+              "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
               "alias": {
-                "display_name": "Brian",
+                "display_name": "Iv\u00e1n B.",
                 "pointer": {
                   "type": "UUID",
-                  "value": "99c85552-c3d3-47d7-a95d-b802ff1136b4",
-                  "name": "Brian"
-                }
-              },
-              "status": "ACTIVE",
-              "setting": {
-                "auto_add_card_transaction": "INACTIVE",
-                "time_auto_add_card_transaction_end": null,
-                "time_auto_add_card_transaction_start": null,
-                "card_ids": [],
-                "card_labels": []
-              },
-              "auto_add_card_transaction": "NONE"
-            }
-          },
-          {
-            "RegistryMembershipNonUser": {
-              "id": 282769156,
-              "created": "2024-12-22 21:38:05.931366",
-              "updated": "2024-12-22 21:38:05.980421",
-              "uuid": "d9cacef3-f350-4629-b0b2-2f9534ecdee4",
-              "alias": {
-                "display_name": "Julia",
-                "pointer": {
-                  "type": "UUID",
-                  "value": "d9cacef3-f350-4629-b0b2-2f9534ecdee4",
-                  "name": "Julia"
-                }
-              },
-              "status": "ACTIVE",
-              "setting": {
-                "auto_add_card_transaction": "INACTIVE",
-                "time_auto_add_card_transaction_end": null,
-                "time_auto_add_card_transaction_start": null,
-                "card_ids": [],
-                "card_labels": []
-              },
-              "auto_add_card_transaction": "NONE"
-            }
-          },
-          {
-            "RegistryMembershipNonUser": {
-              "id": 282769157,
-              "created": "2024-12-22 21:38:05.939420",
-              "updated": "2024-12-22 21:38:05.991124",
-              "uuid": "93620233-f0a4-4085-9f56-05273967c158",
-              "alias": {
-                "display_name": "Thomas",
-                "pointer": {
-                  "type": "UUID",
-                  "value": "93620233-f0a4-4085-9f56-05273967c158",
-                  "name": "Thomas"
+                  "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                  "name": "Iv\u00e1n B."
                 }
               },
               "status": "ACTIVE",
@@ -115,40 +65,40 @@
             }
           }
         ],
-        "last_activity_timestamp": "2024-12-22 21:38:06.044994",
-        "public_identifier_token": "tISWyMCgrIMgFuxudZ",
+        "last_activity_timestamp": "2025-08-19 07:41:55.579088",
+        "public_identifier_token": "txehNflvKuQpbuMllH",
         "all_registry_entry": [
           {
             "RegistryEntry": {
-              "id": 1189636561,
-              "created": "2024-12-22 21:38:06.024302",
-              "updated": "2024-12-22 21:38:06.024302",
-              "uuid": "5d1d3bac-9cca-4476-9449-c49c18117138",
+              "id": 1492055611,
+              "created": "2025-08-19 07:36:18.833636",
+              "updated": "2025-08-19 07:36:18.833636",
+              "uuid": "b31a1b8f-c0f9-42ed-bd95-4badaa8b0848",
               "status": "ACTIVE",
               "amount": {
-                "currency": "USD",
-                "value": "-85.00"
+                "currency": "EUR",
+                "value": "-50.00"
               },
               "amount_local": {
-                "currency": "USD",
-                "value": "-85.00"
+                "currency": "EUR",
+                "value": "-50.00"
               },
               "exchange_rate": "1",
-              "description": "Hotel",
+              "description": "\u23f3Parque Nacional Plitvice ESTUDIANTE",
               "type": "MANUAL",
               "type_transaction": "NORMAL",
               "membership_owned": {
                 "RegistryMembershipNonUser": {
-                  "id": 282769154,
-                  "created": "2024-12-22 21:38:05.908984",
-                  "updated": "2024-12-22 21:38:05.986859",
-                  "uuid": "68c504e3-3ebc-4be3-be6d-ee8f2b794aca",
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
                   "alias": {
-                    "display_name": "Alex",
+                    "display_name": "Ivan R.",
                     "pointer": {
                       "type": "UUID",
-                      "value": "d11e9afa-cd1c-4622-8358-f99e122fd6ac",
-                      "name": "Alex"
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
                     }
                   },
                   "status": "ACTIVE",
@@ -165,109 +115,52 @@
               "allocations": [
                 {
                   "amount": {
-                    "currency": "USD",
-                    "value": "-20.00"
+                    "currency": "EUR",
+                    "value": "-40.00"
                   },
                   "amount_local": {
-                    "currency": "USD",
-                    "value": "-20.00"
+                    "currency": "EUR",
+                    "value": "-40.00"
                   },
                   "membership": {
                     "RegistryMembershipNonUser": {
-                      "id": 282769154,
-                      "created": "2024-12-22 21:38:05.908984",
-                      "updated": "2024-12-22 21:38:05.986859",
-                      "uuid": "68c504e3-3ebc-4be3-be6d-ee8f2b794aca",
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
                       "alias": {
-                        "display_name": "Alex",
+                        "display_name": "Ivan R.",
                         "pointer": {
                           "type": "UUID",
-                          "value": "d11e9afa-cd1c-4622-8358-f99e122fd6ac",
-                          "name": "Alex"
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
                         }
                       }
                     }
                   },
-                  "type": "RATIO",
-                  "share_ratio": 1
+                  "type": "AMOUNT"
                 },
                 {
                   "amount": {
-                    "currency": "USD",
-                    "value": "-20.00"
+                    "currency": "EUR",
+                    "value": "-10.00"
                   },
                   "amount_local": {
-                    "currency": "USD",
-                    "value": "-20.00"
+                    "currency": "EUR",
+                    "value": "-10.00"
                   },
                   "membership": {
                     "RegistryMembershipNonUser": {
-                      "id": 282769156,
-                      "created": "2024-12-22 21:38:05.931366",
-                      "updated": "2024-12-22 21:38:05.980421",
-                      "uuid": "d9cacef3-f350-4629-b0b2-2f9534ecdee4",
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
                       "alias": {
-                        "display_name": "Julia",
+                        "display_name": "Iv\u00e1n B.",
                         "pointer": {
                           "type": "UUID",
-                          "value": "d9cacef3-f350-4629-b0b2-2f9534ecdee4",
-                          "name": "Julia"
-                        }
-                      }
-                    }
-                  },
-                  "type": "RATIO",
-                  "share_ratio": 1
-                },
-                {
-                  "amount": {
-                    "currency": "USD",
-                    "value": "-20.00"
-                  },
-                  "amount_local": {
-                    "currency": "USD",
-                    "value": "-20.00"
-                  },
-                  "membership": {
-                    "RegistryMembershipNonUser": {
-                      "id": 282769157,
-                      "created": "2024-12-22 21:38:05.939420",
-                      "updated": "2024-12-22 21:38:05.991124",
-                      "uuid": "93620233-f0a4-4085-9f56-05273967c158",
-                      "alias": {
-                        "display_name": "Thomas",
-                        "pointer": {
-                          "type": "UUID",
-                          "value": "93620233-f0a4-4085-9f56-05273967c158",
-                          "name": "Thomas"
-                        }
-                      }
-                    }
-                  },
-                  "type": "RATIO",
-                  "share_ratio": 1
-                },
-                {
-                  "amount": {
-                    "currency": "USD",
-                    "value": "-25.00"
-                  },
-                  "amount_local": {
-                    "currency": "USD",
-                    "value": "-25.00"
-                  },
-                  "membership": {
-                    "RegistryMembershipNonUser": {
-                      "id": 282769155,
-                      "created": "2024-12-22 21:38:05.923173",
-                      "updated": "2024-12-22 21:38:05.994001",
-                      "uuid": "99c85552-c3d3-47d7-a95d-b802ff1136b4",
-                      "alias": {
-                        "display_name": "Brian",
-                        "pointer": {
-                          "type": "UUID",
-                          "value": "99c85552-c3d3-47d7-a95d-b802ff1136b4",
-                          "name": "Brian"
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
                         }
                       }
                     }
@@ -276,42 +169,42 @@
                 }
               ],
               "attachment": [],
-              "category": "UNCATEGORIZED",
+              "category": "ENTERTAINMENT",
               "category_custom": null,
-              "date": "2018-10-16 17:46:56.000000"
+              "date": "2025-08-19 07:35:31.662000"
             }
           },
           {
             "RegistryEntry": {
-              "id": 1189636559,
-              "created": "2024-12-22 21:38:06.002576",
-              "updated": "2024-12-22 21:38:06.002576",
-              "uuid": "7182b067-8f2f-423c-9dee-220228b779e7",
+              "id": 1492050844,
+              "created": "2025-08-19 07:32:48.467167",
+              "updated": "2025-08-19 07:32:48.467167",
+              "uuid": "23a102c3-17fc-43d7-a104-eab51dc8ad3c",
               "status": "ACTIVE",
               "amount": {
-                "currency": "USD",
-                "value": "-13.00"
+                "currency": "EUR",
+                "value": "-110.00"
               },
               "amount_local": {
-                "currency": "USD",
-                "value": "-13.00"
+                "currency": "EUR",
+                "value": "-110.00"
               },
               "exchange_rate": "1",
-              "description": "Picnic",
+              "description": "\ud83d\udcb6 Kotor 0809-1109",
               "type": "MANUAL",
               "type_transaction": "NORMAL",
               "membership_owned": {
                 "RegistryMembershipNonUser": {
-                  "id": 282769155,
-                  "created": "2024-12-22 21:38:05.923173",
-                  "updated": "2024-12-22 21:38:05.994001",
-                  "uuid": "99c85552-c3d3-47d7-a95d-b802ff1136b4",
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
                   "alias": {
-                    "display_name": "Brian",
+                    "display_name": "Ivan R.",
                     "pointer": {
                       "type": "UUID",
-                      "value": "99c85552-c3d3-47d7-a95d-b802ff1136b4",
-                      "name": "Brian"
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
                     }
                   },
                   "status": "ACTIVE",
@@ -328,25 +221,25 @@
               "allocations": [
                 {
                   "amount": {
-                    "currency": "USD",
-                    "value": "-3.25"
+                    "currency": "EUR",
+                    "value": "-55.00"
                   },
                   "amount_local": {
-                    "currency": "USD",
-                    "value": "-3.25"
+                    "currency": "EUR",
+                    "value": "-55.00"
                   },
                   "membership": {
                     "RegistryMembershipNonUser": {
-                      "id": 282769154,
-                      "created": "2024-12-22 21:38:05.908984",
-                      "updated": "2024-12-22 21:38:05.986859",
-                      "uuid": "68c504e3-3ebc-4be3-be6d-ee8f2b794aca",
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
                       "alias": {
-                        "display_name": "Alex",
+                        "display_name": "Iv\u00e1n B.",
                         "pointer": {
                           "type": "UUID",
-                          "value": "d11e9afa-cd1c-4622-8358-f99e122fd6ac",
-                          "name": "Alex"
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
                         }
                       }
                     }
@@ -356,81 +249,25 @@
                 },
                 {
                   "amount": {
-                    "currency": "USD",
-                    "value": "-3.25"
+                    "currency": "EUR",
+                    "value": "-55.00"
                   },
                   "amount_local": {
-                    "currency": "USD",
-                    "value": "-3.25"
+                    "currency": "EUR",
+                    "value": "-55.00"
                   },
                   "membership": {
                     "RegistryMembershipNonUser": {
-                      "id": 282769156,
-                      "created": "2024-12-22 21:38:05.931366",
-                      "updated": "2024-12-22 21:38:05.980421",
-                      "uuid": "d9cacef3-f350-4629-b0b2-2f9534ecdee4",
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
                       "alias": {
-                        "display_name": "Julia",
+                        "display_name": "Ivan R.",
                         "pointer": {
                           "type": "UUID",
-                          "value": "d9cacef3-f350-4629-b0b2-2f9534ecdee4",
-                          "name": "Julia"
-                        }
-                      }
-                    }
-                  },
-                  "type": "RATIO",
-                  "share_ratio": 1
-                },
-                {
-                  "amount": {
-                    "currency": "USD",
-                    "value": "-3.25"
-                  },
-                  "amount_local": {
-                    "currency": "USD",
-                    "value": "-3.25"
-                  },
-                  "membership": {
-                    "RegistryMembershipNonUser": {
-                      "id": 282769157,
-                      "created": "2024-12-22 21:38:05.939420",
-                      "updated": "2024-12-22 21:38:05.991124",
-                      "uuid": "93620233-f0a4-4085-9f56-05273967c158",
-                      "alias": {
-                        "display_name": "Thomas",
-                        "pointer": {
-                          "type": "UUID",
-                          "value": "93620233-f0a4-4085-9f56-05273967c158",
-                          "name": "Thomas"
-                        }
-                      }
-                    }
-                  },
-                  "type": "RATIO",
-                  "share_ratio": 1
-                },
-                {
-                  "amount": {
-                    "currency": "USD",
-                    "value": "-3.25"
-                  },
-                  "amount_local": {
-                    "currency": "USD",
-                    "value": "-3.25"
-                  },
-                  "membership": {
-                    "RegistryMembershipNonUser": {
-                      "id": 282769155,
-                      "created": "2024-12-22 21:38:05.923173",
-                      "updated": "2024-12-22 21:38:05.994001",
-                      "uuid": "99c85552-c3d3-47d7-a95d-b802ff1136b4",
-                      "alias": {
-                        "display_name": "Brian",
-                        "pointer": {
-                          "type": "UUID",
-                          "value": "99c85552-c3d3-47d7-a95d-b802ff1136b4",
-                          "name": "Brian"
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
                         }
                       }
                     }
@@ -440,42 +277,42 @@
                 }
               ],
               "attachment": [],
-              "category": "UNCATEGORIZED",
+              "category": "TRAVEL",
               "category_custom": null,
-              "date": "2018-10-16 17:45:56.000000"
+              "date": "2025-08-19 07:32:20.790000"
             }
           },
           {
             "RegistryEntry": {
-              "id": 1189636558,
-              "created": "2024-12-22 21:38:05.967886",
-              "updated": "2024-12-22 21:38:05.967886",
-              "uuid": "973a5a27-4f87-4119-9237-7f1a5dca1d26",
+              "id": 1492019477,
+              "created": "2025-08-19 07:08:17.084882",
+              "updated": "2025-08-19 07:32:17.397887",
+              "uuid": "63ecb4e2-c564-4b61-a979-88f3666c86bd",
               "status": "ACTIVE",
               "amount": {
-                "currency": "USD",
-                "value": "-64.00"
+                "currency": "EUR",
+                "value": "-180.00"
               },
               "amount_local": {
-                "currency": "USD",
-                "value": "-64.00"
+                "currency": "EUR",
+                "value": "-180.00"
               },
               "exchange_rate": "1",
-              "description": "Car",
+              "description": "\u231b\ufe0f Makaraska 0509-0809",
               "type": "MANUAL",
               "type_transaction": "NORMAL",
               "membership_owned": {
                 "RegistryMembershipNonUser": {
-                  "id": 282769156,
-                  "created": "2024-12-22 21:38:05.931366",
-                  "updated": "2024-12-22 21:38:05.980421",
-                  "uuid": "d9cacef3-f350-4629-b0b2-2f9534ecdee4",
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
                   "alias": {
-                    "display_name": "Julia",
+                    "display_name": "Ivan R.",
                     "pointer": {
                       "type": "UUID",
-                      "value": "d9cacef3-f350-4629-b0b2-2f9534ecdee4",
-                      "name": "Julia"
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
                     }
                   },
                   "status": "ACTIVE",
@@ -492,25 +329,25 @@
               "allocations": [
                 {
                   "amount": {
-                    "currency": "USD",
-                    "value": "-16.00"
+                    "currency": "EUR",
+                    "value": "-90.00"
                   },
                   "amount_local": {
-                    "currency": "USD",
-                    "value": "-16.00"
+                    "currency": "EUR",
+                    "value": "-90.00"
                   },
                   "membership": {
                     "RegistryMembershipNonUser": {
-                      "id": 282769154,
-                      "created": "2024-12-22 21:38:05.908984",
-                      "updated": "2024-12-22 21:38:05.986859",
-                      "uuid": "68c504e3-3ebc-4be3-be6d-ee8f2b794aca",
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
                       "alias": {
-                        "display_name": "Alex",
+                        "display_name": "Iv\u00e1n B.",
                         "pointer": {
                           "type": "UUID",
-                          "value": "d11e9afa-cd1c-4622-8358-f99e122fd6ac",
-                          "name": "Alex"
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
                         }
                       }
                     }
@@ -520,81 +357,25 @@
                 },
                 {
                   "amount": {
-                    "currency": "USD",
-                    "value": "-16.00"
+                    "currency": "EUR",
+                    "value": "-90.00"
                   },
                   "amount_local": {
-                    "currency": "USD",
-                    "value": "-16.00"
+                    "currency": "EUR",
+                    "value": "-90.00"
                   },
                   "membership": {
                     "RegistryMembershipNonUser": {
-                      "id": 282769156,
-                      "created": "2024-12-22 21:38:05.931366",
-                      "updated": "2024-12-22 21:38:05.980421",
-                      "uuid": "d9cacef3-f350-4629-b0b2-2f9534ecdee4",
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
                       "alias": {
-                        "display_name": "Julia",
+                        "display_name": "Ivan R.",
                         "pointer": {
                           "type": "UUID",
-                          "value": "d9cacef3-f350-4629-b0b2-2f9534ecdee4",
-                          "name": "Julia"
-                        }
-                      }
-                    }
-                  },
-                  "type": "RATIO",
-                  "share_ratio": 1
-                },
-                {
-                  "amount": {
-                    "currency": "USD",
-                    "value": "-16.00"
-                  },
-                  "amount_local": {
-                    "currency": "USD",
-                    "value": "-16.00"
-                  },
-                  "membership": {
-                    "RegistryMembershipNonUser": {
-                      "id": 282769157,
-                      "created": "2024-12-22 21:38:05.939420",
-                      "updated": "2024-12-22 21:38:05.991124",
-                      "uuid": "93620233-f0a4-4085-9f56-05273967c158",
-                      "alias": {
-                        "display_name": "Thomas",
-                        "pointer": {
-                          "type": "UUID",
-                          "value": "93620233-f0a4-4085-9f56-05273967c158",
-                          "name": "Thomas"
-                        }
-                      }
-                    }
-                  },
-                  "type": "RATIO",
-                  "share_ratio": 1
-                },
-                {
-                  "amount": {
-                    "currency": "USD",
-                    "value": "-16.00"
-                  },
-                  "amount_local": {
-                    "currency": "USD",
-                    "value": "-16.00"
-                  },
-                  "membership": {
-                    "RegistryMembershipNonUser": {
-                      "id": 282769155,
-                      "created": "2024-12-22 21:38:05.923173",
-                      "updated": "2024-12-22 21:38:05.994001",
-                      "uuid": "99c85552-c3d3-47d7-a95d-b802ff1136b4",
-                      "alias": {
-                        "display_name": "Brian",
-                        "pointer": {
-                          "type": "UUID",
-                          "value": "99c85552-c3d3-47d7-a95d-b802ff1136b4",
-                          "name": "Brian"
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
                         }
                       }
                     }
@@ -604,9 +385,2061 @@
                 }
               ],
               "attachment": [],
-              "category": "UNCATEGORIZED",
+              "category": "TRAVEL",
               "category_custom": null,
-              "date": "2018-10-16 17:44:56.000000"
+              "date": "2025-08-19 06:46:27.218000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491977313,
+              "created": "2025-08-19 06:27:02.688467",
+              "updated": "2025-08-19 06:45:32.970224",
+              "uuid": "02e92a5f-a35b-402c-87de-5cf27f6af8d2",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-65.00"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-65.00"
+              },
+              "exchange_rate": "1",
+              "description": "Dubrovnik 0408-0508",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-32.50"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-32.50"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-32.50"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-32.50"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRAVEL",
+              "category_custom": null,
+              "date": "2025-08-19 06:26:00.514000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491975970,
+              "created": "2025-08-19 06:25:33.074846",
+              "updated": "2025-08-19 06:25:41.326321",
+              "uuid": "59ab2d47-15a3-4d09-9925-1d8b32a8ddd1",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-41.31"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-41.31"
+              },
+              "exchange_rate": "1",
+              "description": "\ud83d\udcb6 Plitvice 2908-3008",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-20.65"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-20.65"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-20.66"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-20.66"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRAVEL",
+              "category_custom": null,
+              "date": "2025-08-18 06:23:00.000000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491970972,
+              "created": "2025-08-19 06:19:41.428430",
+              "updated": "2025-08-19 07:36:57.499925",
+              "uuid": "b0ea5562-a828-4b65-8c08-95656268edea",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-34.00"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-34.00"
+              },
+              "exchange_rate": "1",
+              "description": "\u231b\ufe0fFlixBus Plitvice - Zadar",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-17.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-17.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-17.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-17.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRANSPORT",
+              "category_custom": null,
+              "date": "2025-08-19 06:19:21.075000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491970692,
+              "created": "2025-08-19 06:19:19.975470",
+              "updated": "2025-08-19 07:37:06.465818",
+              "uuid": "63cae7cc-7dd3-43f8-8b79-cb42d98e3808",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-34.00"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-34.00"
+              },
+              "exchange_rate": "1",
+              "description": "\u231b\ufe0f FlixBus Zagreb - Plitvice",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-17.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-17.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-17.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-17.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRANSPORT",
+              "category_custom": null,
+              "date": "2025-08-19 06:18:55.096000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491970230,
+              "created": "2025-08-19 06:18:44.203370",
+              "updated": "2025-08-19 07:35:29.566127",
+              "uuid": "abe96076-637c-4083-a68a-991ad4349e06",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-28.00"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-28.00"
+              },
+              "exchange_rate": "1",
+              "description": "\u231b\ufe0fBarco Korcula - Dubrovnik 0409",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-14.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-14.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-14.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-14.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRANSPORT",
+              "category_custom": null,
+              "date": "2025-08-19 06:18:16.939000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491969802,
+              "created": "2025-08-19 06:18:15.502064",
+              "updated": "2025-08-19 07:34:56.440748",
+              "uuid": "ffcb6489-17e3-4a15-b7f8-bd57b6c46ca6",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-21.00"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-21.00"
+              },
+              "exchange_rate": "1",
+              "description": "\u23f3Barco Hvar - Korcula 0209",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-10.50"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-10.50"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-10.50"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-10.50"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRANSPORT",
+              "category_custom": null,
+              "date": "2025-08-19 06:15:10.442000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491967152,
+              "created": "2025-08-19 06:15:06.052452",
+              "updated": "2025-08-19 06:15:06.052452",
+              "uuid": "2a279b52-325f-4c01-a686-a3d6dd889042",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-16.72"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-16.72"
+              },
+              "exchange_rate": "1",
+              "description": "\u23f3Barco Split - Hvar 0109",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-8.36"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-8.36"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-8.36"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-8.36"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRANSPORT",
+              "category_custom": null,
+              "date": "2025-08-19 06:13:58.232000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491960308,
+              "created": "2025-08-19 06:05:59.846609",
+              "updated": "2025-08-19 06:05:59.846609",
+              "uuid": "10083514-4dce-449f-9ce0-b580f2b70d13",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-15.90"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-15.90"
+              },
+              "exchange_rate": "1",
+              "description": "FlixBus Sibenik Trogir",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-7.95"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-7.95"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-7.95"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-7.95"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRANSPORT",
+              "category_custom": null,
+              "date": "2025-08-19 06:05:31.251000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491959918,
+              "created": "2025-08-19 06:05:23.641000",
+              "updated": "2025-08-19 06:05:29.809655",
+              "uuid": "828a046b-3ffe-41d1-af99-419250cb3270",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-23.46"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-23.46"
+              },
+              "exchange_rate": "1",
+              "description": "FlixBus Zadar Sibenik",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-11.73"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-11.73"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-11.73"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-11.73"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRANSPORT",
+              "category_custom": null,
+              "date": "2025-08-19 06:04:50.015000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491959474,
+              "created": "2025-08-19 06:04:48.308637",
+              "updated": "2025-08-19 06:04:48.308637",
+              "uuid": "01278d39-4b30-424d-af88-8a8bb9bd5ef9",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-46.50"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-46.50"
+              },
+              "exchange_rate": "1",
+              "description": "FlixBus Zagreb Ljubljana",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-23.25"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-23.25"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-23.25"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-23.25"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRANSPORT",
+              "category_custom": null,
+              "date": "2025-08-19 06:04:22.938000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491338141,
+              "created": "2025-08-18 18:25:56.049826",
+              "updated": "2025-08-18 18:26:03.260780",
+              "uuid": "7b7ea6e4-2b53-4bc6-933a-c66085fe0ce2",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-64.00"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-64.00"
+              },
+              "exchange_rate": "1",
+              "description": "\u231b\ufe0fTrogir 3108-0109",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-32.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-32.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-32.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-32.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRAVEL",
+              "category_custom": null,
+              "date": "2025-08-18 18:13:34.909000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491311103,
+              "created": "2025-08-18 18:13:30.362517",
+              "updated": "2025-08-18 18:13:30.362517",
+              "uuid": "c6ac81d4-71ff-4199-aa38-bd9362ff8b6d",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-70.00"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-70.00"
+              },
+              "exchange_rate": "1",
+              "description": "\ud83d\udcb6 Zadar 3008-3108",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-35.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-35.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-35.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-35.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRAVEL",
+              "category_custom": null,
+              "date": "2025-08-18 18:12:47.800000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491307425,
+              "created": "2025-08-18 18:11:49.835409",
+              "updated": "2025-08-18 18:11:49.835409",
+              "uuid": "877aaeba-451b-4e61-a56b-656e785a5d00",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-110.00"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-110.00"
+              },
+              "exchange_rate": "1",
+              "description": "\ud83d\udcb6 Zagreb 2708-2908",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-55.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-55.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-55.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-55.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRAVEL",
+              "category_custom": null,
+              "date": "2025-08-18 18:11:02.003000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491300573,
+              "created": "2025-08-18 18:08:47.945609",
+              "updated": "2025-08-18 18:08:47.945609",
+              "uuid": "a82f4589-02fa-4501-98f1-f2168049e442",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-50.00"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-50.00"
+              },
+              "exchange_rate": "1",
+              "description": "Hvar 0109-0209",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-25.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-25.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-25.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-25.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRAVEL",
+              "category_custom": null,
+              "date": "2025-08-18 18:08:33.093000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491299863,
+              "created": "2025-08-18 18:08:28.169362",
+              "updated": "2025-08-18 18:08:28.169362",
+              "uuid": "0ae8b512-fd1e-4eb9-9f9c-71c2100025ee",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-100.00"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-100.00"
+              },
+              "exchange_rate": "1",
+              "description": "Korcula 0209-0409",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-50.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-50.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-50.00"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-50.00"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "TRAVEL",
+              "category_custom": null,
+              "date": "2025-08-18 18:07:19.620000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491297345,
+              "created": "2025-08-18 18:07:16.095482",
+              "updated": "2025-08-18 18:07:16.095482",
+              "uuid": "cfd64266-cbc9-40b1-aea8-b58435d4d222",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-11.00"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-11.00"
+              },
+              "exchange_rate": "1",
+              "description": "Bilbao Gij\u00f3n",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-5.50"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-5.50"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-5.50"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-5.50"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "OTHER",
+              "category_custom": "Vuelos \ud83d\udee9\ufe0f",
+              "date": "2025-08-18 18:06:40.383000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491295676,
+              "created": "2025-08-18 18:06:32.706749",
+              "updated": "2025-08-18 18:06:32.706749",
+              "uuid": "5b03cdec-61e5-4934-82fa-a75099cc7a3f",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-46.78"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-46.78"
+              },
+              "exchange_rate": "1",
+              "description": "Roma Bilbao",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-23.39"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-23.39"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-23.39"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-23.39"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "OTHER",
+              "category_custom": "Vuelos \ud83d\udee9\ufe0f",
+              "date": "2025-08-18 18:05:54.604000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491294245,
+              "created": "2025-08-18 18:05:53.475095",
+              "updated": "2025-08-18 18:05:53.475095",
+              "uuid": "ec6c542c-0960-4172-a259-03f076073141",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-57.98"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-57.98"
+              },
+              "exchange_rate": "1",
+              "description": "Dubvronik Roma",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-28.99"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-28.99"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-28.99"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-28.99"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "OTHER",
+              "category_custom": "Vuelos \ud83d\udee9\ufe0f",
+              "date": "2025-08-18 18:05:26.432000"
+            }
+          },
+          {
+            "RegistryEntry": {
+              "id": 1491293254,
+              "created": "2025-08-18 18:05:25.804718",
+              "updated": "2025-08-18 18:05:25.804718",
+              "uuid": "f0c9200e-7cb6-4822-b27e-3e8e7fb059fc",
+              "status": "ACTIVE",
+              "amount": {
+                "currency": "EUR",
+                "value": "-184.10"
+              },
+              "amount_local": {
+                "currency": "EUR",
+                "value": "-184.10"
+              },
+              "exchange_rate": "1",
+              "description": "Asturias Zagreb",
+              "type": "MANUAL",
+              "type_transaction": "NORMAL",
+              "membership_owned": {
+                "RegistryMembershipNonUser": {
+                  "id": 364419389,
+                  "created": "2025-08-18 18:02:10.571293",
+                  "updated": "2025-08-18 18:05:25.811031",
+                  "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                  "alias": {
+                    "display_name": "Ivan R.",
+                    "pointer": {
+                      "type": "UUID",
+                      "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "name": "Ivan R."
+                    }
+                  },
+                  "status": "ACTIVE",
+                  "setting": {
+                    "auto_add_card_transaction": "INACTIVE",
+                    "time_auto_add_card_transaction_end": null,
+                    "time_auto_add_card_transaction_start": null,
+                    "card_ids": [],
+                    "card_labels": []
+                  },
+                  "auto_add_card_transaction": "NONE"
+                }
+              },
+              "allocations": [
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-92.05"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-92.05"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419391,
+                      "created": "2025-08-18 18:02:10.591952",
+                      "updated": "2025-08-18 18:05:25.825619",
+                      "uuid": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                      "alias": {
+                        "display_name": "Iv\u00e1n B.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "502e9f0c-332a-40b8-a740-04894bd0636c",
+                          "name": "Iv\u00e1n B."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                },
+                {
+                  "amount": {
+                    "currency": "EUR",
+                    "value": "-92.05"
+                  },
+                  "amount_local": {
+                    "currency": "EUR",
+                    "value": "-92.05"
+                  },
+                  "membership": {
+                    "RegistryMembershipNonUser": {
+                      "id": 364419389,
+                      "created": "2025-08-18 18:02:10.571293",
+                      "updated": "2025-08-18 18:05:25.811031",
+                      "uuid": "e42ec90c-549f-4487-8d61-976db8e60581",
+                      "alias": {
+                        "display_name": "Ivan R.",
+                        "pointer": {
+                          "type": "UUID",
+                          "value": "e42ec90c-549f-4487-8d61-976db8e60581",
+                          "name": "Ivan R."
+                        }
+                      }
+                    }
+                  },
+                  "type": "RATIO",
+                  "share_ratio": 1
+                }
+              ],
+              "attachment": [],
+              "category": "OTHER",
+              "category_custom": "Vuelos \ud83d\udee9\ufe0f",
+              "date": "2025-08-18 18:02:41.352000"
             }
           }
         ],

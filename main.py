@@ -196,20 +196,77 @@ class TricountHandler:
 
     @staticmethod
     def write_to_excel(transactions, file_name):
+        import openpyxl
+        from openpyxl.utils import get_column_letter
+
         workbook = openpyxl.Workbook()
         sheet = workbook.active
         sheet.title = "Tricount Transactions"
 
-        headers = ["Who Paid", "Total", "Currency", "Description", "When", "Involved", "File Names", "Attachment URLs", "Category"]
+        base_headers = ["Who Paid", "Total", "Currency", "Description", "When", "Involved", "File Names",
+                        "Attachment URLs", "Category"]
+
+        # Lista de participantes, ordenada
+        participants = sorted(set(t["Who Paid"] for t in transactions))
+
+        # Encabezado extendido: base + participantes (que pagaron)
+        headers = base_headers + participants
         sheet.append(headers)
 
+        for t in transactions:
+            row = TricountHandler.prepare_transaction_data(t)
 
-        for transaction in transactions:
-            row_data = TricountHandler.prepare_transaction_data(transaction)
-            sheet.append(row_data)
+            # Para cada participante: cuánto pagó en esa transacción
+            paid_by_values = []
+            for p in participants:
+                # Si es quien pagó, pone el total (positivo)
+                if p == t["Who Paid"]:
+                    paid_by_values.append(t["Total"])
+                else:
+                    # Si no pagó, pone 0 o vacío
+                    paid_by_values.append(0)
+            sheet.append(row + paid_by_values)
+
+        # Fila vacía
+        sheet.append([])
+
+        start_data_row = 2
+        end_data_row = sheet.max_row - 1  # fila anterior a la vacía
+
+        total_row_idx = sheet.max_row + 1
+
+        total_row = ["Total"] + [""] * (len(base_headers) - 1)
+        start_col_idx = len(base_headers) + 1
+
+        for i, participant in enumerate(participants):
+            col_letter = get_column_letter(start_col_idx + i)
+            sum_range = f"{col_letter}{start_data_row}:{col_letter}{end_data_row}"
+            formula = f"=SUM({sum_range})"
+            total_row.append(formula)
+
+        sheet.append(total_row)
+
+        # Fila de porcentaje
+        percentage_row = ["Porcentaje"] + [""] * (len(base_headers) - 1)
+        first_participant_col = get_column_letter(start_col_idx)
+        last_participant_col = get_column_letter(start_col_idx + len(participants) - 1)
+        total_general_formula = f"=SUM({first_participant_col}{total_row_idx}:{last_participant_col}{total_row_idx})"
+
+        for i in range(len(participants)):
+            col_letter = get_column_letter(start_col_idx + i)
+            formula = f"=IF({total_general_formula}=0,0,{col_letter}{total_row_idx}/{total_general_formula})"
+            percentage_row.append(formula)
+
+        sheet.append(percentage_row)
+
+        from openpyxl.styles import numbers
+        for i in range(len(participants)):
+            col_idx = start_col_idx + i
+            cell = sheet.cell(row=sheet.max_row, column=col_idx)
+            cell.number_format = numbers.FORMAT_PERCENTAGE_00
 
         workbook.save(f"{file_name}.xlsx")
-        print(f"Transactions have been saved to {file_name}.xlsx.")
+        print(f"Transacciones guardadas en {file_name}.xlsx")
 
     @staticmethod
     def write_to_csv(transactions, file_name):
@@ -225,10 +282,15 @@ class TricountHandler:
 
         Each transaction will be processed by the `prepare_transaction_data` method and written to the file.
         """
-        with open(f"{file_name}.csv", "w") as csvfile:
-            headers = ["Who Paid", "Total", "Currency", "Description", "When", "Involved", "File Names", "Attachment URLs", "Category"]
+        with open(f"{file_name}.csv", "w", encoding="utf-8", newline='') as csvfile:
+            headers = ["Who Paid", "Total", "Currency", "Description", "When", "Involved", "File Names",
+                       "Attachment URLs", "Category"]
             transaction_writer = csv.writer(csvfile, delimiter=";")
             transaction_writer.writerow(headers)
+
+            for transaction in transactions:
+                row_data = TricountHandler.prepare_transaction_data(transaction)
+                transaction_writer.writerow(row_data)
 
             # Iterate through each transaction and write its data to the CSV file
             for transaction in transactions:
@@ -255,7 +317,7 @@ class TricountHandler:
         # Sort members alphabetically based on their "Name"
         members = sorted([member["Name"] for member in memberships])
 
-        with open(f"{file_name}.csv", "w") as csvfile:
+        with open(f"{file_name}.csv", "w", encoding="utf-8", newline='') as csvfile:
             headers = ["Date", "Title"] + [f"Paid by {member}" for member in members] + [f"Paid for {member}" for member in members] + ["Currency", "Category"]
             transaction_writer = csv.writer(csvfile, delimiter=",")  # Sesterce expects "," delimiter
             transaction_writer.writerow(headers)
@@ -270,14 +332,14 @@ class TricountHandler:
 
 if __name__ == "__main__":
     # example key
-    tricount_key = "tISWyMCgrIMgFuxudZ"
+    tricount_key = "txehNflvKuQpbuMllH"
 
     api = TricountAPI()
     api.authenticate()
     data = api.fetch_tricount_data(tricount_key)
 
     # save data to local file
-    with open('response_data.json', 'w') as f:
+    with open('response_data.json', 'w', ) as f:
         json.dump(data, f, indent=2)
 
     # load data from local file
@@ -289,8 +351,8 @@ if __name__ == "__main__":
 
     memberships, transactions = handler.parse_tricount_data(data)
 
-    handler.write_to_csv(transactions, file_name=f"Transactions {tricount_title}")
+    #handler.write_to_csv(transactions, file_name=f"Transactions {tricount_title}")
 
     #handler.write_to_excel(transactions, file_name=f"Transactions {tricount_title}")
-    #handler.write_to_sesterce_csv(memberships, transactions, f"Transaction {tricount_title} (Sesterce)")
+    handler.write_to_sesterce_csv(memberships, transactions, f"Transaction {tricount_title} (Sesterce)")
     #handler.download_attachments(transactions, download_folder=f"Attachments {tricount_title}")
